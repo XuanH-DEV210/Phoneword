@@ -16,11 +16,13 @@ public partial class MainPage : ContentPage
 
         if (!string.IsNullOrEmpty(translatedNumber))
         {
-            // TODO:
+            CallButton.IsEnabled = true;
+            CallButton.Text = "Call " + translatedNumber;
         }
         else
         {
-            // TODO:
+            CallButton.IsEnabled = false;
+            CallButton.Text = "Call";
         }
     }
 }
